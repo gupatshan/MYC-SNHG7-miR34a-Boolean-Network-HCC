@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gxl SYSTEM "http://gin.univ-mrs.fr/GINsim/GINML_2_1.dtd">
+<gxl>
+  <graph id="defaultID" class="regulatory" nodeorder="DDR ATM AMPK Wip1 Mdm2 p53 p53_A p53INP1 p53_K p21 MYC lncRNA_SNGH7 miR_34a SIRT1 NLRP3 Caspase1 GSDMD E2F1 AKT CDK46CyclinD RB1 Cdc25 PUMA BCL2 BAX Caspase3 Caspase9 PROLIFERATION RESISTANCE SENESCENCE PYROPTOSIS APOPTOSIS">
+    <node id="DDR" maxvalue="1">
+      <parameter val="1" idActiveInteractions="DDR:DDR:1"/>
+      <annotation>
+        <comment>DDR is an input node marked with an auto-regulation.</comment>
+      </annotation>
+    </node>
+    <node id="ATM" maxvalue="1">
+      <parameter val="1" idActiveInteractions="DDR:ATM:1"/>
+      <parameter val="1" idActiveInteractions="DDR:ATM:1 E2F1:ATM:1"/>
+      <parameter val="1" idActiveInteractions="DDR:ATM:1 Wip1:ATM:1 E2F1:ATM:1"/>
+    </node>
+    <node id="AMPK" maxvalue="1">
+      <parameter val="1" idActiveInteractions="ATM:AMPK:1"/>
+    </node>
+    <node id="Wip1" maxvalue="1">
+      <parameter val="1" idActiveInteractions="E2F1:Wip1:1"/>
+    </node>
+    <node id="Mdm2" maxvalue="1">
+      <parameter val="1"/>
+      <parameter val="1" idActiveInteractions="AKT:Mdm2:1"/>
+      <parameter val="1" idActiveInteractions="p53:Mdm2:1"/>
+      <parameter val="1" idActiveInteractions="p53:Mdm2:1 AKT:Mdm2:1"/>
+      <parameter val="1" idActiveInteractions="ATM:Mdm2:1 p53:Mdm2:1 AKT:Mdm2:1"/>
+    </node>
+    <node id="p53" maxvalue="1">
+      <parameter val="1" idActiveInteractions="ATM:p53:1"/>
+      <parameter val="1" idActiveInteractions="ATM:p53:1 AMPK:p53:1"/>
+      <parameter val="1" idActiveInteractions="ATM:p53:1 AMPK:p53:1 Wip1:p53:1"/>
+    </node>
+    <node id="p53_A" maxvalue="1">
+      <parameter val="1" idActiveInteractions="p53:p53_A:1"/>
+      <parameter val="1" idActiveInteractions="p53:p53_A:1 p53INP1:p53_A:1"/>
+      <parameter val="1" idActiveInteractions="Wip1:p53_A:1 p53:p53_A:1"/>
+    </node>
+    <node id="p53INP1" maxvalue="1">
+      <parameter val="1" idActiveInteractions="p53_K:p53INP1:1"/>
+      <parameter val="1" idActiveInteractions="p53_A:p53INP1:1"/>
+      <parameter val="1" idActiveInteractions="p53_A:p53INP1:1 p53_K:p53INP1:1"/>
+    </node>
+    <node id="p53_K" maxvalue="1">
+      <parameter val="1" idActiveInteractions="p53:p53_K:1"/>
+    </node>
+    <node id="p21" maxvalue="1">
+      <parameter val="1"/>
+      <parameter val="1" idActiveInteractions="p53_A:p21:1"/>
+      <parameter val="1" idActiveInteractions="p53_A:p21:1 Caspase3:p21:1"/>
+      <parameter val="1" idActiveInteractions="p53_A:p21:1 AKT:p21:1"/>
+      <parameter val="1" idActiveInteractions="p53_A:p21:1 AKT:p21:1 Caspase3:p21:1"/>
+      <parameter val="1" idActiveInteractions="p53_A:p21:1 MYC:p21:1"/>
+      <parameter val="1" idActiveInteractions="p53_A:p21:1 MYC:p21:1 Caspase3:p21:1"/>
+      <parameter val="1" idActiveInteractions="p53_A:p21:1 MYC:p21:1 AKT:p21:1"/>
+      <parameter val="1" idActiveInteractions="p53_A:p21:1 MYC:p21:1 AKT:p21:1 Caspase3:p21:1"/>
+    </node>
+    <node id="MYC" maxvalue="1">
+      <parameter val="1"/>
+      <parameter val="1" idActiveInteractions="E2F1:MYC:1"/>
+      <parameter val="1" idActiveInteractions="miR_34a:MYC:1 E2F1:MYC:1"/>
+    </node>
+    <node id="lncRNA_SNGH7" maxvalue="1">
+      <parameter val="1" idActiveInteractions="MYC:lncRNA_SNGH7:1"/>
+    </node>
+    <node id="miR_34a" maxvalue="1">
+      <parameter val="1" idActiveInteractions="p53:miR_34a:1"/>
+    </node>
+    <node id="SIRT1" maxvalue="1">
+      <parameter val="1"/>
+      <parameter val="1" idActiveInteractions="E2F1:SIRT1:1"/>
+      <parameter val="1" idActiveInteractions="miR_34a:SIRT1:1 E2F1:SIRT1:1"/>
+    </node>
+    <node id="NLRP3" maxvalue="1">
+      <parameter val="1" idActiveInteractions="p53_K:NLRP3:1"/>
+    </node>
+    <node id="Caspase1" maxvalue="1">
+      <parameter val="1" idActiveInteractions="NLRP3:Caspase1:1"/>
+    </node>
+    <node id="GSDMD" maxvalue="1">
+      <parameter val="1" idActiveInteractions="Caspase1:GSDMD:1"/>
+      <parameter val="1" idActiveInteractions="Caspase1:GSDMD:1 Caspase3:GSDMD:1"/>
+      <parameter val="1" idActiveInteractions="AMPK:GSDMD:1 Caspase1:GSDMD:1"/>
+    </node>
+    <node id="E2F1" maxvalue="1">
+      <parameter val="1"/>
+      <parameter val="1" idActiveInteractions="Cdc25:E2F1:1"/>
+      <parameter val="1" idActiveInteractions="RB1:E2F1:1"/>
+      <parameter val="1" idActiveInteractions="RB1:E2F1:1 Cdc25:E2F1:1"/>
+      <parameter val="1" idActiveInteractions="miR_34a:E2F1:1 Cdc25:E2F1:1"/>
+    </node>
+    <node id="AKT" maxvalue="1">
+      <parameter val="1"/>
+    </node>
+    <node id="CDK46CyclinD" maxvalue="1">
+      <parameter val="1"/>
+      <parameter val="1" idActiveInteractions="Cdc25:CDK46CyclinD:1"/>
+      <parameter val="1" idActiveInteractions="miR_34a:CDK46CyclinD:1 Cdc25:CDK46CyclinD:1"/>
+      <parameter val="1" idActiveInteractions="p21:CDK46CyclinD:1"/>
+      <parameter val="1" idActiveInteractions="p21:CDK46CyclinD:1 Cdc25:CDK46CyclinD:1"/>
+    </node>
+    <node id="RB1" maxvalue="1">
+      <parameter val="1"/>
+    </node>
+    <node id="Cdc25" maxvalue="1">
+      <parameter val="1"/>
+      <parameter val="1" idActiveInteractions="miR_34a:Cdc25:1"/>
+      <parameter val="1" idActiveInteractions="ATM:Cdc25:1"/>
+    </node>
+    <node id="PUMA" maxvalue="1">
+      <parameter val="1" idActiveInteractions="p53_K:PUMA:1"/>
+    </node>
+    <node id="BCL2" maxvalue="1">
+      <parameter val="1"/>
+      <parameter val="1" idActiveInteractions="AKT:BCL2:1"/>
+      <parameter val="1" idActiveInteractions="miR_34a:BCL2:1 AKT:BCL2:1"/>
+    </node>
+    <node id="BAX" maxvalue="1">
+      <parameter val="1" idActiveInteractions="p53_K:BAX:1"/>
+    </node>
+    <node id="Caspase3" maxvalue="1">
+      <parameter val="1" idActiveInteractions="BAX:Caspase3:1 Caspase9:Caspase3:1"/>
+      <parameter val="1" idActiveInteractions="BCL2:Caspase3:1 BAX:Caspase3:1 Caspase9:Caspase3:1"/>
+      <parameter val="1" idActiveInteractions="Caspase1:Caspase3:1"/>
+      <parameter val="1" idActiveInteractions="Caspase1:Caspase3:1 Caspase9:Caspase3:1"/>
+      <parameter val="1" idActiveInteractions="Caspase1:Caspase3:1 BAX:Caspase3:1"/>
+      <parameter val="1" idActiveInteractions="Caspase1:Caspase3:1 BAX:Caspase3:1 Caspase9:Caspase3:1"/>
+      <parameter val="1" idActiveInteractions="Caspase1:Caspase3:1 BCL2:Caspase3:1 BAX:Caspase3:1 Caspase9:Caspase3:1"/>
+      <parameter val="1" idActiveInteractions="p21:Caspase3:1 BAX:Caspase3:1 Caspase9:Caspase3:1"/>
+      <parameter val="1" idActiveInteractions="p21:Caspase3:1 BCL2:Caspase3:1 BAX:Caspase3:1 Caspase9:Caspase3:1"/>
+      <parameter val="1" idActiveInteractions="p21:Caspase3:1 Caspase1:Caspase3:1 BAX:Caspase3:1 Caspase9:Caspase3:1"/>
+      <parameter val="1" idActiveInteractions="p21:Caspase3:1 Caspase1:Caspase3:1 BCL2:Caspase3:1 BAX:Caspase3:1 Caspase9:Caspase3:1"/>
+    </node>
+    <node id="Caspase9" maxvalue="1">
+      <parameter val="1" idActiveInteractions="Caspase3:Caspase9:1"/>
+    </node>
+    <node id="PROLIFERATION" maxvalue="1">
+      <parameter val="1" idActiveInteractions="Mdm2:PROLIFERATION:1"/>
+    </node>
+    <node id="RESISTANCE" maxvalue="1">
+      <parameter val="1" idActiveInteractions="E2F1:RESISTANCE:1"/>
+    </node>
+    <node id="SENESCENCE" maxvalue="1">
+      <parameter val="1" idActiveInteractions="p53_A:SENESCENCE:1 p21:SENESCENCE:1"/>
+    </node>
+    <node id="PYROPTOSIS" maxvalue="1">
+      <parameter val="1" idActiveInteractions="GSDMD:PYROPTOSIS:1"/>
+    </node>
+    <node id="APOPTOSIS" maxvalue="1">
+      <parameter val="1" idActiveInteractions="Caspase3:APOPTOSIS:1"/>
+    </node>
+    <edge id="DDR:DDR:1" from="DDR" to="DDR" sign="positive" minvalue="1"/>
+    <edge id="DDR:ATM:1" from="DDR" to="ATM" sign="positive" minvalue="1"/>
+    <edge id="Wip1:ATM:1" from="Wip1" to="ATM" sign="negative" minvalue="1"/>
+    <edge id="E2F1:ATM:1" from="E2F1" to="ATM" sign="positive" minvalue="1"/>
+    <edge id="ATM:AMPK:1" from="ATM" to="AMPK" sign="positive" minvalue="1"/>
+    <edge id="E2F1:Wip1:1" from="E2F1" to="Wip1" sign="positive" minvalue="1"/>
+    <edge id="ATM:Mdm2:1" from="ATM" to="Mdm2" sign="negative" minvalue="1"/>
+    <edge id="p53:Mdm2:1" from="p53" to="Mdm2" sign="positive" minvalue="1"/>
+    <edge id="AKT:Mdm2:1" from="AKT" to="Mdm2" sign="positive" minvalue="1"/>
+    <edge id="ATM:p53:1" from="ATM" to="p53" sign="positive" minvalue="1"/>
+    <edge id="AMPK:p53:1" from="AMPK" to="p53" sign="positive" minvalue="1"/>
+    <edge id="Wip1:p53:1" from="Wip1" to="p53" sign="negative" minvalue="1"/>
+    <edge id="Mdm2:p53:1" from="Mdm2" to="p53" sign="negative" minvalue="1"/>
+    <edge id="SIRT1:p53:1" from="SIRT1" to="p53" sign="negative" minvalue="1"/>
+    <edge id="Wip1:p53_A:1" from="Wip1" to="p53_A" sign="negative" minvalue="1"/>
+    <edge id="p53:p53_A:1" from="p53" to="p53_A" sign="positive" minvalue="1"/>
+    <edge id="p53INP1:p53_A:1" from="p53INP1" to="p53_A" sign="negative" minvalue="1"/>
+    <edge id="p53_K:p53_A:1" from="p53_K" to="p53_A" sign="negative" minvalue="1"/>
+    <edge id="SIRT1:p53_A:1" from="SIRT1" to="p53_A" sign="negative" minvalue="1"/>
+    <edge id="p53_A:p53INP1:1" from="p53_A" to="p53INP1" sign="positive" minvalue="1"/>
+    <edge id="p53_K:p53INP1:1" from="p53_K" to="p53INP1" sign="positive" minvalue="1"/>
+    <edge id="p53:p53_K:1" from="p53" to="p53_K" sign="positive" minvalue="1"/>
+    <edge id="p53_A:p53_K:1" from="p53_A" to="p53_K" sign="negative" minvalue="1"/>
+    <edge id="SIRT1:p53_K:1" from="SIRT1" to="p53_K" sign="negative" minvalue="1"/>
+    <edge id="p53_A:p21:1" from="p53_A" to="p21" sign="positive" minvalue="1"/>
+    <edge id="MYC:p21:1" from="MYC" to="p21" sign="negative" minvalue="1"/>
+    <edge id="AKT:p21:1" from="AKT" to="p21" sign="negative" minvalue="1"/>
+    <edge id="Caspase3:p21:1" from="Caspase3" to="p21" sign="negative" minvalue="1"/>
+    <edge id="miR_34a:MYC:1" from="miR_34a" to="MYC" sign="negative" minvalue="1"/>
+    <edge id="E2F1:MYC:1" from="E2F1" to="MYC" sign="positive" minvalue="1"/>
+    <edge id="MYC:lncRNA_SNGH7:1" from="MYC" to="lncRNA_SNGH7" sign="positive" minvalue="1"/>
+    <edge id="p53:miR_34a:1" from="p53" to="miR_34a" sign="positive" minvalue="1"/>
+    <edge id="lncRNA_SNGH7:miR_34a:1" from="lncRNA_SNGH7" to="miR_34a" sign="negative" minvalue="1"/>
+    <edge id="miR_34a:SIRT1:1" from="miR_34a" to="SIRT1" sign="negative" minvalue="1"/>
+    <edge id="E2F1:SIRT1:1" from="E2F1" to="SIRT1" sign="positive" minvalue="1"/>
+    <edge id="p53_K:NLRP3:1" from="p53_K" to="NLRP3" sign="positive" minvalue="1"/>
+    <edge id="SIRT1:NLRP3:1" from="SIRT1" to="NLRP3" sign="negative" minvalue="1"/>
+    <edge id="BCL2:NLRP3:1" from="BCL2" to="NLRP3" sign="negative" minvalue="1"/>
+    <edge id="NLRP3:Caspase1:1" from="NLRP3" to="Caspase1" sign="positive" minvalue="1"/>
+    <edge id="AMPK:GSDMD:1" from="AMPK" to="GSDMD" sign="negative" minvalue="1"/>
+    <edge id="Caspase1:GSDMD:1" from="Caspase1" to="GSDMD" sign="positive" minvalue="1"/>
+    <edge id="Caspase3:GSDMD:1" from="Caspase3" to="GSDMD" sign="negative" minvalue="1"/>
+    <edge id="miR_34a:E2F1:1" from="miR_34a" to="E2F1" sign="negative" minvalue="1"/>
+    <edge id="RB1:E2F1:1" from="RB1" to="E2F1" sign="negative" minvalue="1"/>
+    <edge id="Cdc25:E2F1:1" from="Cdc25" to="E2F1" sign="positive" minvalue="1"/>
+    <edge id="AMPK:AKT:1" from="AMPK" to="AKT" sign="negative" minvalue="1"/>
+    <edge id="p21:CDK46CyclinD:1" from="p21" to="CDK46CyclinD" sign="negative" minvalue="1"/>
+    <edge id="miR_34a:CDK46CyclinD:1" from="miR_34a" to="CDK46CyclinD" sign="negative" minvalue="1"/>
+    <edge id="Cdc25:CDK46CyclinD:1" from="Cdc25" to="CDK46CyclinD" sign="positive" minvalue="1"/>
+    <edge id="CDK46CyclinD:RB1:1" from="CDK46CyclinD" to="RB1" sign="negative" minvalue="1"/>
+    <edge id="ATM:Cdc25:1" from="ATM" to="Cdc25" sign="negative" minvalue="1"/>
+    <edge id="miR_34a:Cdc25:1" from="miR_34a" to="Cdc25" sign="negative" minvalue="1"/>
+    <edge id="p53_K:PUMA:1" from="p53_K" to="PUMA" sign="positive" minvalue="1"/>
+    <edge id="miR_34a:BCL2:1" from="miR_34a" to="BCL2" sign="negative" minvalue="1"/>
+    <edge id="AKT:BCL2:1" from="AKT" to="BCL2" sign="positive" minvalue="1"/>
+    <edge id="PUMA:BCL2:1" from="PUMA" to="BCL2" sign="negative" minvalue="1"/>
+    <edge id="p53_K:BAX:1" from="p53_K" to="BAX" sign="positive" minvalue="1"/>
+    <edge id="BCL2:BAX:1" from="BCL2" to="BAX" sign="negative" minvalue="1"/>
+    <edge id="p21:Caspase3:1" from="p21" to="Caspase3" sign="negative" minvalue="1"/>
+    <edge id="Caspase1:Caspase3:1" from="Caspase1" to="Caspase3" sign="positive" minvalue="1"/>
+    <edge id="BCL2:Caspase3:1" from="BCL2" to="Caspase3" sign="negative" minvalue="1"/>
+    <edge id="BAX:Caspase3:1" from="BAX" to="Caspase3" sign="positive" minvalue="1"/>
+    <edge id="Caspase9:Caspase3:1" from="Caspase9" to="Caspase3" sign="positive" minvalue="1"/>
+    <edge id="GSDMD:Caspase9:1" from="GSDMD" to="Caspase9" sign="negative" minvalue="1"/>
+    <edge id="BCL2:Caspase9:1" from="BCL2" to="Caspase9" sign="negative" minvalue="1"/>
+    <edge id="Caspase3:Caspase9:1" from="Caspase3" to="Caspase9" sign="positive" minvalue="1"/>
+    <edge id="Mdm2:PROLIFERATION:1" from="Mdm2" to="PROLIFERATION" sign="positive" minvalue="1"/>
+    <edge id="E2F1:RESISTANCE:1" from="E2F1" to="RESISTANCE" sign="positive" minvalue="1"/>
+    <edge id="p53_A:SENESCENCE:1" from="p53_A" to="SENESCENCE" sign="positive" minvalue="1"/>
+    <edge id="p21:SENESCENCE:1" from="p21" to="SENESCENCE" sign="positive" minvalue="1"/>
+    <edge id="GSDMD:PYROPTOSIS:1" from="GSDMD" to="PYROPTOSIS" sign="positive" minvalue="1"/>
+    <edge id="Caspase3:APOPTOSIS:1" from="Caspase3" to="APOPTOSIS" sign="positive" minvalue="1"/>
+  </graph>
+</gxl>
